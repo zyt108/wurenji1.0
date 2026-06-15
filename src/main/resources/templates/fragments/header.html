@@ -1,0 +1,25 @@
+<!-- 2.0 -->
+<!DOCTYPE html>
+<html lang="zh-CN" xmlns:th="http://www.thymeleaf.org">
+<body>
+<div th:fragment="header(title, subtitle)">
+    <div class="page-header-bar">
+        <div class="container">
+            <div class="row">
+                <div class="col-sm-7">
+                    <h3 th:text="${title}">标题</h3>
+                    <p class="subtitle" th:if="${subtitle}" th:text="${subtitle}"></p>
+                </div>
+                <div class="col-sm-5 text-right header-actions" style="padding-top:6px;">
+                    <a class="btn-header" th:href="@{/drones}">台账列表</a>
+                    <a class="btn-header btn-header-primary" th:href="@{/drones/new}">新增无人机</a>
+                    <form th:action="@{/logout}" method="post" style="display:inline;">
+                        <button type="submit" class="btn-header">退出</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>

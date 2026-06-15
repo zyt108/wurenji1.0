@@ -1,0 +1,21 @@
+# 2.0
+server:
+  port: 8081
+
+spring:
+  profiles:
+    active: sqlite
+  thymeleaf:
+    cache: false
+
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  configuration:
+    map-underscore-to-camel-case: true
+
+ai:
+  api-key: ""
+
+logging:
+  level:
+    com.example.baseplatform: INFO

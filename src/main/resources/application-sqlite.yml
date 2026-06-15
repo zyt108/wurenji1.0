@@ -1,0 +1,9 @@
+# 2.0
+spring:
+  datasource:
+    driver-class-name: org.sqlite.JDBC
+    url: jdbc:sqlite:./data/baseplatform.db
+    type: com.alibaba.druid.pool.DruidDataSource
+  datasource.druid:
+    initial-size: 1
+    max-active: 5

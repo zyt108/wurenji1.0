@@ -1,0 +1,287 @@
+/* 2.0 */
+/* basePlatform — Bootstrap 3 主色 #337ab7 */
+
+body {
+    background-color: #f0f3f7;
+    font-family: "Helvetica Neue", Helvetica, "Microsoft YaHei", Arial, sans-serif;
+    color: #333;
+}
+
+.page-header-bar {
+    background: linear-gradient(135deg, #2e6da4 0%, #337ab7 100%);
+    color: #fff;
+    padding: 16px 0;
+    margin-bottom: 24px;
+    box-shadow: 0 2px 8px rgba(51, 122, 183, 0.25);
+}
+
+.page-header-bar h3 {
+    margin: 0;
+    font-size: 20px;
+    font-weight: 600;
+}
+
+.page-header-bar .subtitle {
+    margin: 4px 0 0;
+    font-size: 12px;
+    opacity: 0.85;
+}
+
+.page-header-bar .header-actions a,
+.page-header-bar .header-actions button {
+    color: #fff;
+    opacity: 0.92;
+    background: transparent;
+    border: none;
+    padding: 6px 12px;
+}
+
+.page-header-bar .header-actions a:hover,
+.page-header-bar .header-actions button:hover {
+    color: #fff;
+    opacity: 1;
+    text-decoration: none;
+}
+
+.page-header-bar .btn-header {
+    border: 1px solid rgba(255, 255, 255, 0.6);
+    border-radius: 4px;
+    margin-left: 8px;
+}
+
+.page-header-bar .btn-header-primary {
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.content-wrap {
+    padding-bottom: 40px;
+}
+
+.panel-card {
+    border: none;
+    border-radius: 6px;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 20px;
+}
+
+.panel-card .panel-heading {
+    background: #fff;
+    border-bottom: 1px solid #eee;
+    border-radius: 6px 6px 0 0;
+    font-weight: 600;
+    color: #337ab7;
+    padding: 14px 18px;
+}
+
+.panel-card .panel-body {
+    padding: 18px;
+}
+
+.stats-row {
+    margin-bottom: 20px;
+}
+
+.stats-row .stat-card {
+    background: #fff;
+    border-radius: 6px;
+    padding: 18px;
+    text-align: center;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.06);
+    margin-bottom: 15px;
+}
+
+.stats-row .stat-value {
+    font-size: 30px;
+    font-weight: 700;
+    color: #337ab7;
+    line-height: 1.2;
+}
+
+.stats-row .stat-label {
+    color: #888;
+    font-size: 13px;
+    margin-top: 4px;
+}
+
+.toolbar {
+    margin-bottom: 16px;
+}
+
+.toolbar .btn-primary {
+    padding-left: 18px;
+    padding-right: 18px;
+}
+
+.table-card .table {
+    margin-bottom: 0;
+    background: #fff;
+}
+
+.table-card .table > thead > tr > th {
+    background: #f8fafc;
+    border-bottom: 2px solid #e8edf2;
+    color: #555;
+    font-weight: 600;
+}
+
+.table-card .table > tbody > tr:hover {
+    background: #f5f9fc;
+}
+
+.badge-status {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.badge-ready {
+    background: #dff0d8;
+    color: #3c763d;
+}
+
+.badge-maintenance {
+    background: #fcf8e3;
+    color: #8a6d3b;
+}
+
+.badge-retired {
+    background: #f2dede;
+    color: #a94442;
+}
+
+.badge-risk-low {
+    background: #d9edf7;
+    color: #31708f;
+}
+
+.badge-risk-medium {
+    background: #fcf8e3;
+    color: #8a6d3b;
+}
+
+.badge-risk-high {
+    background: #f2dede;
+    color: #a94442;
+}
+
+.ai-tags {
+    color: #666;
+    font-size: 12px;
+    max-width: 160px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+    display: inline-block;
+}
+
+.table-actions .btn {
+    margin-right: 4px;
+}
+
+.form-page .form-section-title {
+    font-size: 14px;
+    font-weight: 600;
+    color: #337ab7;
+    margin: 0 0 14px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid #eee;
+}
+
+.form-page label {
+    font-weight: 600;
+    color: #555;
+    font-size: 13px;
+}
+
+.form-page .form-control {
+    border-radius: 4px;
+    box-shadow: none;
+    border-color: #d0d7de;
+}
+
+.form-page .form-control:focus {
+    border-color: #337ab7;
+    box-shadow: 0 0 0 2px rgba(51, 122, 183, 0.15);
+}
+
+.form-page .help-hint {
+    color: #999;
+    font-size: 12px;
+    margin-top: 4px;
+}
+
+.form-actions {
+    margin-top: 24px;
+    padding-top: 18px;
+    border-top: 1px solid #eee;
+}
+
+.empty-tip {
+    text-align: center;
+    padding: 40px 20px;
+    color: #999;
+}
+
+.empty-tip .glyphicon {
+    font-size: 36px;
+    color: #ccc;
+    margin-bottom: 12px;
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(160deg, #e8f0f8 0%, #f0f3f7 50%, #dce8f4 100%);
+}
+
+.login-wrapper {
+    width: 100%;
+    max-width: 420px;
+    padding: 20px;
+}
+
+.login-wrapper .panel {
+    border: none;
+    border-radius: 8px;
+    box-shadow: 0 8px 32px rgba(51, 122, 183, 0.15);
+    overflow: hidden;
+}
+
+.login-wrapper .panel-heading {
+    background: linear-gradient(135deg, #2e6da4 0%, #337ab7 100%);
+    color: #fff;
+    border: none;
+    padding: 24px;
+    text-align: center;
+}
+
+.login-wrapper .panel-heading h3 {
+    margin: 0;
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.login-wrapper .panel-heading p {
+    margin: 8px 0 0;
+    opacity: 0.9;
+    font-size: 13px;
+}
+
+.login-wrapper .panel-body {
+    padding: 28px 24px 24px;
+}
+
+.form-error {
+    margin-bottom: 16px;
+}
+
+@media (max-width: 768px) {
+    .page-header-bar .header-actions {
+        text-align: left;
+        margin-top: 10px;
+    }
+}

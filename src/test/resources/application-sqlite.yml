@@ -1,0 +1,6 @@
+# 2.0
+spring:
+  datasource:
+    driver-class-name: org.sqlite.JDBC
+    url: jdbc:sqlite:mem:testdb;mode=memory;cache=shared
+    type: com.alibaba.druid.pool.DruidDataSource
